@@ -1,0 +1,127 @@
+# Göktürk (Orkhon) FUTO klavye yerleşimi — Türkçe F klavye tabanlı, 3 satır
+#
+# Tasarım: docs/superpowers/specs/2026-11-27-gokturk-klavye-design.md
+# Doğrulama: python3 tools/validate_layout.py layout/OldTurkic/old-turkic-orkhon.yaml
+#   (PyYAML yoksa: uv run --with pyyaml python3 tools/validate_layout.py <dosya>)
+#
+# Kural: Göktürk karakterleri ve noktalama (U+205A, U+2E30) yalnız kaçışla +
+# üstlerinde Unicode ad yorum satırıyla yazılır (ham glif yok — dosya RTL
+# okunabilirliği). Orkhon bloğunun (U+10C00–U+10C48) yüksek surrogate'u
+# \ud803'tür; \ud800 U+10000 (Linear B) anlamına gelir — Task 1'de
+# nameslist ile doğrulandı.
+#
+# Yapı: 3 harf satırı (üst/ana/alt) + alt satır. $shift YOK: Orkhon'da harf
+# durumu yok; autoShift ÜST DÜZEY anahtardır (Keyboard.kt:293) ve
+# attributes içine yazılamaz (KeyAttributes'ta yok — kaml katı parse eder).
+# $delete 3. satır sonunda; alt satır açık verildiği için motor otomatik
+# eklemez (LayoutSpec: şablon ekleme yalnız açık bottom satırı yokken).
+# Ünlüler F'deki ünlü evlerinde (e/ı/o/u); en sık sesler ana satırda;
+# f tuşu P'ye tarihsel karşılığıyla oturur. Kalın/ince çiftleri tek tuş +
+# uzun basma (birincil kalın). Nihai tuş dağılımı telefon spike'ında
+# parmak ekonomisine göre cilalanacak (Spec: Yapımcıya kalan).
+name: Göktürkçe / Orkhon
+description: Göktürk (Orkhon) alfabesi — Türkçe F klavye mantığı; kalın/ince çiftleri uzun basmada
+languages: [otk]
+autoShift: false
+attributes: { moreKeyMode: OnlyExplicit }
+rows:
+  # ── Üst satır (10 tuş): art/sessiz sesler + kalan çift-sesliler
+  - letters:
+      # U+10C2D: OLD TURKIC LETTER ORKHON ENG — ğ tuşu (NG)
+      - "\ud803\udc2d"
+      # U+10C41: OLD TURKIC LETTER ORKHON ESH — h tuşu (Ş)
+      - "\ud803\udc41"
+      # U+10C38: OLD TURKIC LETTER ORKHON OQ — i tuşu (OQ)
+      - "\ud803\udc38"
+      # U+10C1C: OLD TURKIC LETTER ORKHON OEK — ö tuşu (OEK)
+      - "\ud803\udc1c"
+      # U+10C36: OLD TURKIC LETTER ORKHON IQ — z tuşu (IQ)
+      - "\ud803\udc36"
+      # U+10C32: OLD TURKIC LETTER ORKHON EC — s (sağ) tuşu (Ç)
+      - "\ud803\udc32"
+      # U+10C21: OLD TURKIC LETTER ORKHON ELT — x tuşu (ELT)
+      - "\ud803\udc21"
+      # U+10C30: OLD TURKIC LETTER ORKHON OP — ü tuşu (OP)
+      - "\ud803\udc30"
+      # U+10C28: OLD TURKIC LETTER ORKHON ENC — kalan tuş: NÇ
+      - "\ud803\udc28"
+      # U+10C2A: OLD TURKIC LETTER ORKHON ENY — kalan tuş: ENY
+      - "\ud803\udc2a"
+  # ── Ana satır (11 tuş): en sık sesler + ünlü evleri (e/ı/o/u)
+  - letters:
+      # U+10C2F: OLD TURKIC LETTER ORKHON EP — f tuşu (P — tarihsel karşılık)
+      - "\ud803\udc2f"
+      # U+10C23: OLD TURKIC LETTER ORKHON AN — d tuşu, kalın N
+      # U+10C24: OLD TURKIC LETTER ORKHON AEN — uzun basma: ince çift
+      - ["\ud803\udc23", "\ud803\udc24"]
+      # U+10C34: OLD TURKIC LETTER ORKHON AQ — k tuşu, kalın K
+      # U+10C1A: OLD TURKIC LETTER ORKHON AEK — uzun basma: ince çift
+      - ["\ud803\udc34", "\ud803\udc1a"]
+      # U+10C3D: OLD TURKIC LETTER ORKHON AS — s tuşu, kalın S
+      # U+10C3E: OLD TURKIC LETTER ORKHON AES — uzun basma: ince çift
+      - ["\ud803\udc3d", "\ud803\udc3e"]
+      # U+10C31: OLD TURKIC LETTER ORKHON IC — y tuşu (iÇ)
+      - "\ud803\udc31"
+      # U+10C03: OLD TURKIC LETTER ORKHON I — ı tuşu (I/İ ünlüsü)
+      - "\ud803\udc03"
+      # U+10C06: OLD TURKIC LETTER ORKHON O — o tuşu (O/U ünlüsü)
+      - "\ud803\udc06"
+      # U+10C00: OLD TURKIC LETTER ORKHON A — e tuşu (A/E ünlüsü)
+      - "\ud803\udc00"
+      # U+10C07: OLD TURKIC LETTER ORKHON OE — u tuşu (Ö/Ü ünlüsü)
+      - "\ud803\udc07"
+      # U+10C3A: OLD TURKIC LETTER ORKHON AR — b tuşu, kalın R
+      # U+10C3C: OLD TURKIC LETTER ORKHON AER — uzun basma: ince çift
+      - ["\ud803\udc3a", "\ud803\udc3c"]
+      # U+10C43: OLD TURKIC LETTER ORKHON AT — t tuşu, kalın T
+      # U+10C45: OLD TURKIC LETTER ORKHON AET — uzun basma: ince çift
+      - ["\ud803\udc43", "\ud803\udc45"]
+  # ── Alt satır (9 tuş + $delete): kalın çiftlerin birincilleri
+  - letters:
+      # U+10C09: OLD TURKIC LETTER ORKHON AB — c tuşu, kalın B
+      # U+10C0B: OLD TURKIC LETTER ORKHON AEB — uzun basma: ince çift
+      - ["\ud803\udc09", "\ud803\udc0b"]
+      # U+10C11: OLD TURKIC LETTER ORKHON AD — ç tuşu, kalın D
+      # U+10C13: OLD TURKIC LETTER ORKHON AED — uzun basma: ince çift
+      - ["\ud803\udc11", "\ud803\udc13"]
+      # U+10C0D: OLD TURKIC LETTER ORKHON AG — p tuşu, kalın G
+      # U+10C0F: OLD TURKIC LETTER ORKHON AEG — uzun basma: ince çift
+      - ["\ud803\udc0d", "\ud803\udc0f"]
+      # U+10C1E: OLD TURKIC LETTER ORKHON AL — ş tuşu, kalın L
+      # U+10C20: OLD TURKIC LETTER ORKHON AEL — uzun basma: ince çift
+      - ["\ud803\udc1e", "\ud803\udc20"]
+      # U+10C22: OLD TURKIC LETTER ORKHON EM — v tuşu (M)
+      - "\ud803\udc22"
+      # U+10C14: OLD TURKIC LETTER ORKHON EZ — g tuşu (Z)
+      - "\ud803\udc14"
+      # U+10C16: OLD TURKIC LETTER ORKHON AY — ÿ tuşu, kalın Y
+      # U+10C18: OLD TURKIC LETTER ORKHON AEY — uzun basma: ince çift
+      - ["\ud803\udc16", "\ud803\udc18"]
+      # U+10C26: OLD TURKIC LETTER ORKHON ENT — w tuşu (NT)
+      - "\ud803\udc26"
+      # U+10C48: OLD TURKIC LETTER ORKHON BASH — ß tuşu (BASH)
+      - "\ud803\udc48"
+      - $delete
+  # ── Alt satır: $symbols, virgül tuşu → U+2E30, space (uzun basma: U+205A),
+  # nokta tuşu → U+205A, $enter. Bottom satırı klavye attributes'ını MİRAS
+  # ALMAZ (LayoutSpec), bu yüzden noktalama tuşlarında OnlyExplicit tek tek
+  # verildi; space depo içi emsalin aynasıdır: Default/clearflow.yaml.
+  - bottom:
+      - $symbols
+      - type: base
+        # U+2E30: RING POINT — virgül tuşu (başlık işareti)
+        spec: "\u2e30"
+        attributes: { moreKeyMode: OnlyExplicit }
+      # $space şablonu moreKeys kabul etmez (motor: SpaceKey yalnız
+      # attributes alır) — space base tuş olarak kurulur.
+      - type: base
+        spec: "!icon/space_key|!code/key_space"
+        moreKeys:
+          # U+205A: TWO DOT PUNCTUATION — kelime ayırıcı
+          - "\u205a"
+        attributes: { width: Grow, style: Spacebar, showPopup: false, longPressEnabled: true, moreKeyMode: OnlyExplicit }
+      - type: base
+        # U+205A: TWO DOT PUNCTUATION — nokta tuşu (kelime ayırıcı)
+        spec: "\u205a"
+        attributes: { moreKeyMode: OnlyExplicit }
+      - $enter
