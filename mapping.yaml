@@ -675,6 +675,8 @@ languages:
     - clearflow
   nio:
     - nganasan
+  otk:
+    - old-turkic-orkhon
   pa_IN:
     - gurmukhi
   pl:

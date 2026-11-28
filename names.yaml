@@ -112,3 +112,9 @@ tab:
 tkr_RU:
   en: Tsakhur
   tkr_RU: цӀаӀхна миз
+
+# Old Turkic (Göktürk / Orkhon) — https://github.com/futo-org/futo-keyboard-layouts/pull/334
+otk:
+  en: Old Turkic
+  tr: Göktürkçe
+  otk: Göktürkçe
