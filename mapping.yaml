@@ -306,6 +306,7 @@ languages:
     - clearflow
   fa:
     - farsi
+    - farsi_samsung
   fi:
     - nordic
     - qwerty
