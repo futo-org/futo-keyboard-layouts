@@ -1,0 +1,60 @@
+name: Farsi Samsung
+languages: fa
+useZWNJKey: true
+rows:
+  - letters:
+    - type: case
+      normal: ["ص", "ض"]
+      shifted: ["ض", "ص"]
+    - type: case
+      normal: ["ث", "◌ً|\u064B"]
+      shifted: "◌ً|\u064B"
+    - "ق"
+    - "ف"
+    - type: case
+      normal: ["ع", "غ"]
+      shifted: ["غ", "ع"]
+    - ["ه‍|ه", "هٔ", "ة"]
+    - "خ"
+    - "ح"
+    - "ج"
+    - "چ"
+  - letters:
+    - type: case
+      normal: ["ش", "◌َ|\u064e"]
+      shifted: "◌َ|\u064e"
+    - type: case
+      normal: ["س", "◌ُ|\u064f"]
+      shifted: "◌ُ|\u064f"
+    - ["ی", "ئ"]
+    - type: case
+      normal: [ب, "◌ّ|\u0651"]
+      shifted: "◌ّ|\u0651"
+    - type: case
+      normal: [ل, "◌ِ|\u0650"]
+      shifted: "◌ِ|\u0650"
+    - type: case
+      normal: ["ا", "آ", "أ"]
+      shifted: ["آ", "ا", "أ"]
+    - "ت"
+    - "ن"
+    - "م"
+    - "پ"
+  - letters:
+    - $shift
+    - type: case
+      normal: [ط, ظ]
+      shifted: [ظ, ط]
+    - type: case
+      normal: [ز, ژ]
+      shifted: [ژ, ز]
+    - "ر"
+    - type: case
+      normal: [د, ذ]
+      shifted: [ذ, د]
+    - ["و", "ؤ"]
+    - ["ک", "ك"]
+    - type: case
+      normal: ["گ", "ء"]
+      shifted: ["ء", "گ"]
+    - $delete # forces no shift key
