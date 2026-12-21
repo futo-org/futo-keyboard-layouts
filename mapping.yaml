@@ -394,6 +394,7 @@ languages:
     - hindi
     - hindi_compact
     - hindi_devanagari
+    - hindi_wx_ext
   hi_Latn:
     - qwerty
     - qwertz

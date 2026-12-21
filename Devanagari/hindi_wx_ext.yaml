@@ -1,0 +1,151 @@
+name: "Hindi (Wx, extended)"
+languages: hi
+description: "Hindi Wx layout extended with the characters hin-kagapa has but hin-wx lacks."
+attributes: {shiftable: false}
+autoShift: false
+rows:
+  - numbers:
+      - type: case
+        normal: ["`", "2", "3"]
+        shiftedManually: ["~", "2", "3"]
+      - type: case
+        normal: ["१"]
+        shiftedManually: ["!"]
+      - type: case
+        normal: ["२", "₨"]
+        shiftedManually: ["@", "₨"]
+      - type: case
+        normal: ["३"]
+        shiftedManually: ["#"]
+      - type: case
+        normal: ["४", "₹"]
+        shiftedManually: ["$", "₹"]
+      - type: case
+        normal: ["५"]
+        shiftedManually: ["%"]
+      - type: case
+        normal: ["६", "ZWNJ|\u200c"]
+        shiftedManually: ["^", "ZWNJ|\u200c"]
+      - type: case
+        normal: ["७", "ZWJ|\u200d"]
+        shiftedManually: ["&", "ZWJ|\u200d"]
+      - type: case
+        normal: ["८"]
+        shiftedManually: ["*"]
+      - type: case
+        normal: ["९"]
+        shiftedManually: ["("]
+      - type: case
+        normal: ["०", "॰"]
+        shiftedManually: [")", "॰"]
+      - type: case
+        normal: ["-", "॒"]
+        shiftedManually: ["_", "॒"]
+      - type: case
+        normal: ["=", "॑"]
+        shiftedManually: ["+", "॑"]
+  - letters:
+      - type: case
+        normal: ["ृ", "ऋ", "ॠ"]
+        shiftedManually: ["ॄ", "ऋ", "ॠ"]
+      - type: case
+        normal: ["त"]
+        shiftedManually: ["थ"]
+      - type: case
+        normal: ["े", "ए", "ऐ"]
+        shiftedManually: ["ै", "ए", "ऐ"]
+      - type: case
+        normal: ["र", "ऱ"]
+        shiftedManually: ["ष", "ऱ"]
+      - type: case
+        normal: ["ट"]
+        shiftedManually: ["ठ"]
+      - type: case
+        normal: ["य", "ॆ", "ऎ"]
+        shiftedManually: ["य़", "ॆ", "ऎ"]
+      - type: case
+        normal: ["ु", "उ", "ऊ"]
+        shiftedManually: ["ू", "उ", "ऊ"]
+      - type: case
+        normal: ["ि", "इ", "ई"]
+        shiftedManually: ["ी", "इ", "ई"]
+      - type: case
+        normal: ["ो", "ओ", "औ"]
+        shiftedManually: ["ौ", "ओ", "औ"]
+      - type: case
+        normal: ["प", "फ़"]
+        shiftedManually: ["फ", "फ़"]
+      - type: case
+        normal: ["["]
+        shiftedManually: ["{"]
+      - type: case
+        normal: ["]"]
+        shiftedManually: ["}"]
+      - type: case
+        normal: ["\\", "।", "॥"]
+        shiftedManually: ["|", "।", "॥"]
+  - letters:
+      - type: case
+        normal: ["्", "अ", "आ"]
+        shiftedManually: ["ा", "अ", "आ"]
+      - type: case
+        normal: ["स"]
+        shiftedManually: ["श"]
+      - type: case
+        normal: ["ड", "ड़", "ढ़"]
+        shiftedManually: ["ढ", "ड़", "ढ़"]
+      - type: case
+        normal: ["ङ"]
+        shiftedManually: ["ञ"]
+      - type: case
+        normal: ["ग", "ग़"]
+        shiftedManually: ["घ", "ग़"]
+      - type: case
+        normal: ["ह", "ᳵ", "ᳶ"]
+        shiftedManually: ["ः", "ᳵ", "ᳶ"]
+      - type: case
+        normal: ["ज", "ज़"]
+        shiftedManually: ["झ", "ज़"]
+      - type: case
+        normal: ["क", "क़", "ख़"]
+        shiftedManually: ["ख", "क़", "ख़"]
+      - type: case
+        normal: ["ल", "ळ", "ऌ"]
+        shiftedManually: ["ॢ", "ळ", "ऌ"]
+      - type: case
+        normal: [";", "ᳲ", "ᳳ"]
+        shiftedManually: [":", "ᳲ", "ᳳ"]
+      - type: case
+        normal: ["'", "“", "”"]
+        shiftedManually: ["\"", "“", "”"]
+  - letters:
+      - type: case
+        normal: ["ँ", "ऽ", "ॐ"]
+        shiftedManually: ["़", "ऽ", "ॐ"]
+      - type: case
+        normal: ["द", "ऴ"]
+        shiftedManually: ["ध", "ऴ"]
+      - type: case
+        normal: ["च"]
+        shiftedManually: ["छ"]
+      - type: case
+        normal: ["व", "ऒ", "ॲ"]
+        shiftedManually: ["ॊ", "ऒ", "ॲ"]
+      - type: case
+        normal: ["ब"]
+        shiftedManually: ["भ"]
+      - type: case
+        normal: ["न", "ऩ"]
+        shiftedManually: ["ण", "ऩ"]
+      - type: case
+        normal: ["म"]
+        shiftedManually: ["ं"]
+      - type: case
+        normal: [",", "ॅ", "ऍ"]
+        shiftedManually: ["<", "ॅ", "ऍ"]
+      - type: case
+        normal: [".", "ॉ", "ऑ"]
+        shiftedManually: [">", "ॉ", "ऑ"]
+      - type: case
+        normal: ["/"]
+        shiftedManually: ["?"]
