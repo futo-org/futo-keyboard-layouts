@@ -1,0 +1,8 @@
+name: polish_qwerty_g_symbols_shift
+description: The Gboard-like layout for Polish - shifted symbols.
+attributes: {moreKeyMode: OnlyExplicit}
+rows:
+  - letters: [["~"], ["`"], ["|"], ["•", "♪", "♥", "♠", "♦", "♣"], ["√"], ["π", "Π", "µ", "Ω"], ["÷"], ["×"], ["§", "¶"], ["∆"]]
+  - letters: [["£"], ["¢"], ["€"], ["¥"], ["^", "↑", "↓", "←", "→"], ["°", "’", "”"], ["=", "≠", "≈", "∞"], ["{", "("], ["}", ")"], ["\\"]]
+  - letters: [[$symbols], ["%", "‰", "℅"], ["©"], ["®"], ["™"], ["✓"], ["["], ["]"], [$delete]]
+  - bottom: [[$alphabet], ["<", "≤", "‹", "⟨", "«", "??"], [$number], [$space], [">", "≥", "›", "»", "⟩", "??"], [$enter]]
