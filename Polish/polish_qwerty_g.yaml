@@ -1,0 +1,12 @@
+name: polish_qwerty_g
+description: The Gboard-like layout for Polish - layout with letters.
+languages: pl
+layoutSetOverrides:
+  symbols: polish_qwerty_g_symbols
+  symbolsShifted: polish_qwerty_g_symbols_shift
+attributes: { moreKeyMode: OnlyExplicit }
+rows:
+  - letters: [[q, 1], [w, 2], [e, 3, ę, è, é, ê, ë, ė, ē], [r, 4], [t, 5], [y, 6], [u, 7, ü, û, ù, ŭ, ú, ū], [i, 8], [o, 9, ó, ö, ô, ò, õ, œ, ø, ō], [p, 0]]
+  - letters: [[a, ą, á, à, â, ä, æ, ã, å, ā], [s, ś, ß, š], [d], [f], [g], [h], [j], [k], [l, ł]]
+  - letters: [[$shift], [z, ż, ź, ž], [x], [c, ć, ç, č], [v], [b], [n, ń, ñ], [m], [$delete]]
+  - bottom: [[$symbols], [",", "\U0001F606"], [$space], [".", ",", "?", "!", "#", ")", "(", ";", "/", "@", "'", ":", "-", "+", "\"", "%", "&"], [$enter]]
