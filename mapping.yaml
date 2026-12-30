@@ -690,6 +690,7 @@ languages:
     - nordic
     - kasroz
     - clearflow
+    - polish_qwerty_g
   pt_BR:
     - spanish
     - qwerty
