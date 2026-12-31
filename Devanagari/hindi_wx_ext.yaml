@@ -6,29 +6,26 @@ autoShift: false
 rows:
   - numbers:
       - type: case
-        normal: ["`", "2", "3"]
-        shiftedManually: ["~", "2", "3"]
-      - type: case
         normal: ["१"]
         shiftedManually: ["!"]
       - type: case
         normal: ["२", "₨"]
-        shiftedManually: ["@", "₨"]
+        shiftedManually: ["@"]
       - type: case
         normal: ["३"]
         shiftedManually: ["#"]
       - type: case
         normal: ["४", "₹"]
-        shiftedManually: ["$", "₹"]
+        shiftedManually: ["$"]
       - type: case
         normal: ["५"]
         shiftedManually: ["%"]
       - type: case
         normal: ["६", "ZWNJ|\u200c"]
-        shiftedManually: ["^", "ZWNJ|\u200c"]
+        shiftedManually: ["^"]
       - type: case
         normal: ["७", "ZWJ|\u200d"]
-        shiftedManually: ["&", "ZWJ|\u200d"]
+        shiftedManually: ["&"]
       - type: case
         normal: ["८"]
         shiftedManually: ["*"]
@@ -37,115 +34,96 @@ rows:
         shiftedManually: ["("]
       - type: case
         normal: ["०", "॰"]
-        shiftedManually: [")", "॰"]
-      - type: case
-        normal: ["-", "॒"]
-        shiftedManually: ["_", "॒"]
-      - type: case
-        normal: ["=", "॑"]
-        shiftedManually: ["+", "॑"]
+        shiftedManually: [")"]
   - letters:
       - type: case
-        normal: ["ृ", "ऋ", "ॠ"]
-        shiftedManually: ["ॄ", "ऋ", "ॠ"]
+        normal: ["ृ", "ऋ"]
+        shiftedManually: ["ॄ", "ॠ"]
       - type: case
         normal: ["त"]
         shiftedManually: ["थ"]
       - type: case
-        normal: ["े", "ए", "ऐ"]
-        shiftedManually: ["ै", "ए", "ऐ"]
+        normal: ["े", "ए", "ॅ"]
+        shiftedManually: ["ै", "ऐ", "ऍ"]
       - type: case
         normal: ["र", "ऱ"]
-        shiftedManually: ["ष", "ऱ"]
+        shiftedManually: ["ष"]
       - type: case
         normal: ["ट"]
         shiftedManually: ["ठ"]
       - type: case
-        normal: ["य", "ॆ", "ऎ"]
-        shiftedManually: ["य़", "ॆ", "ऎ"]
+        normal: ["य", "ॆ"]
+        shiftedManually: ["य़", "ऎ"]
       - type: case
-        normal: ["ु", "उ", "ऊ"]
-        shiftedManually: ["ू", "उ", "ऊ"]
+        normal: ["ु", "उ"]
+        shiftedManually: ["ू", "ऊ"]
       - type: case
-        normal: ["ि", "इ", "ई"]
-        shiftedManually: ["ी", "इ", "ई"]
+        normal: ["ि", "इ"]
+        shiftedManually: ["ी", "ई"]
       - type: case
-        normal: ["ो", "ओ", "औ"]
-        shiftedManually: ["ौ", "ओ", "औ"]
+        normal: ["ो", "ओ", "ॉ"]
+        shiftedManually: ["ौ", "औ", "ऑ"]
       - type: case
         normal: ["प", "फ़"]
-        shiftedManually: ["फ", "फ़"]
-      - type: case
-        normal: ["["]
-        shiftedManually: ["{"]
-      - type: case
-        normal: ["]"]
-        shiftedManually: ["}"]
-      - type: case
-        normal: ["\\", "।", "॥"]
-        shiftedManually: ["|", "।", "॥"]
+        shiftedManually: ["फ"]
   - letters:
       - type: case
-        normal: ["्", "अ", "आ"]
-        shiftedManually: ["ा", "अ", "आ"]
+        normal: ["्", "अ"]
+        shiftedManually: ["ा", "आ"]
       - type: case
         normal: ["स"]
         shiftedManually: ["श"]
       - type: case
-        normal: ["ड", "ड़", "ढ़"]
-        shiftedManually: ["ढ", "ड़", "ढ़"]
+        normal: ["ड", "ड़"]
+        shiftedManually: ["ढ", "ढ़"]
       - type: case
         normal: ["ङ"]
         shiftedManually: ["ञ"]
       - type: case
         normal: ["ग", "ग़"]
-        shiftedManually: ["घ", "ग़"]
+        shiftedManually: ["घ"]
       - type: case
-        normal: ["ह", "ᳵ", "ᳶ"]
-        shiftedManually: ["ः", "ᳵ", "ᳶ"]
+        normal: ["ह", "ᳵ"]
+        shiftedManually: ["ः", "ᳶ"]
       - type: case
         normal: ["ज", "ज़"]
-        shiftedManually: ["झ", "ज़"]
+        shiftedManually: ["झ"]
       - type: case
-        normal: ["क", "क़", "ख़"]
-        shiftedManually: ["ख", "क़", "ख़"]
+        normal: ["क", "क़"]
+        shiftedManually: ["ख", "ख़"]
       - type: case
-        normal: ["ल", "ळ", "ऌ"]
-        shiftedManually: ["ॢ", "ळ", "ऌ"]
-      - type: case
-        normal: [";", "ᳲ", "ᳳ"]
-        shiftedManually: [":", "ᳲ", "ᳳ"]
-      - type: case
-        normal: ["'", "“", "”"]
-        shiftedManually: ["\"", "“", "”"]
+        normal: ["ल", "ळ", "“"]
+        shiftedManually: ["ॢ", "ऌ", "”"]
   - letters:
+      - $shift
       - type: case
-        normal: ["ँ", "ऽ", "ॐ"]
-        shiftedManually: ["़", "ऽ", "ॐ"]
+        normal: ["ँ", "ऽ", "॒", "॑", "ᳲ"]
+        shiftedManually: ["़", "ॐ", "ᳳ"]
       - type: case
         normal: ["द", "ऴ"]
-        shiftedManually: ["ध", "ऴ"]
+        shiftedManually: ["ध"]
       - type: case
         normal: ["च"]
         shiftedManually: ["छ"]
       - type: case
-        normal: ["व", "ऒ", "ॲ"]
-        shiftedManually: ["ॊ", "ऒ", "ॲ"]
+        normal: ["व", "ऒ"]
+        shiftedManually: ["ॊ", "ॲ"]
       - type: case
         normal: ["ब"]
         shiftedManually: ["भ"]
       - type: case
         normal: ["न", "ऩ"]
-        shiftedManually: ["ण", "ऩ"]
+        shiftedManually: ["ण"]
       - type: case
         normal: ["म"]
         shiftedManually: ["ं"]
-      - type: case
-        normal: [",", "ॅ", "ऍ"]
-        shiftedManually: ["<", "ॅ", "ऍ"]
-      - type: case
-        normal: [".", "ॉ", "ऑ"]
-        shiftedManually: [">", "ॉ", "ऑ"]
-      - type: case
-        normal: ["/"]
-        shiftedManually: ["?"]
+      - $delete
+  - bottom:
+      - $symbols
+      - type: contextual
+        fallbackKey: ","
+      - $action
+      - $space
+      - $optionalzwnj
+      - [".", "।", "॥"]
+      - $enter
